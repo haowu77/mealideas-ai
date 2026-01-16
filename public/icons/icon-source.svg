@@ -1,0 +1,23 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316"/>
+      <stop offset="100%" style="stop-color:#ea580c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- Fork and knife icon -->
+  <g transform="translate(256, 256)" fill="white">
+    <!-- Fork -->
+    <path d="M-80,-140 L-80,-40 Q-80,0 -60,20 L-60,140 L-40,140 L-40,20 Q-20,0 -20,-40 L-20,-140 L-40,-140 L-40,-60 L-60,-60 L-60,-140 Z" opacity="0.95"/>
+    <!-- Knife -->
+    <path d="M40,-140 L40,140 L60,140 L60,20 Q100,-20 100,-100 L100,-140 Z" opacity="0.95"/>
+  </g>
+
+  <!-- Question mark accent -->
+  <circle cx="400" cy="112" r="56" fill="white" opacity="0.9"/>
+  <text x="400" y="132" font-size="72" font-weight="bold" text-anchor="middle" fill="#f97316" font-family="Arial, sans-serif">?</text>
+</svg>
